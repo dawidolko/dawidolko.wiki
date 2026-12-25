@@ -26,6 +26,8 @@ flowchart LR
   R --> J[Jekyll on GitHub Pages] --> W[portfolio.dawidolko.pl]
 ```
 
+![The Skribly ecosystem: three apps (Tracker, Agent 1.2.0 and agent-skills 0.5.0), the platform (ID, Hub, API and Feedback), the base (Core, UI, Docs and the Newsletter) and the five people who build it](https://raw.githubusercontent.com/dawidolko/dawidolko/main/img/readme/ecosystem-light.svg)
+
 ## Key decisions
 
 - **HTML tables in the README.** Jekyll leaves Markdown inside `<details>` as plain text, so the project tables are written as HTML and look the same in both places.
